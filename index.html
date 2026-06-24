@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es"> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plaza Magna Digital Mall</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="../js/script.js"></script>
+</head>
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="logo">
+
+            <img src="../img/Logo.png" alt="Logo Plaza Magna">
+
+            <div>
+                <h2>Plaza Magna Digital Mall</h2>
+                <p>Conectando el futuro del comercio</p>
+            </div>
+
+        </div>
+
+        <nav>
+
+            <ul>
+
+                <li><a href="#">Inicio</a></li>
+                <li><a href="categorias.html">Categorías</a></li>
+                <li><a href="marketplace.html">Marketplace</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="carrito.html">Carrito</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+<!-- HERO PREMIUM -->
+
+    <section class="hero-premium">
+
+    <div class="hero-container">
+
+        <!-- LOGO Y DESCRIPCIÓN -->
+
+        <div class="hero-info">
+
+            <img src="../img/favicol.PNG" alt="Plaza Magna">
+
+            <h1>PLAZA MAGNA DIGITAL MALL</h1>
+
+            <h2>Conectando el futuro del comercio.</h2>
+
+            <p>
+                Somos un ecosistema digital que reúne múltiples marcas y categorías
+                comerciales en un solo lugar para ofrecer experiencias de compra
+                innovadoras, rápidas y seguras.
+            </p>
+
+            <div class="hero-beneficios">
+
+                <div class="beneficio">
+                    🏪
+                    <span>Múltiples Tiendas</span>
+                </div>
+
+                <div class="beneficio">
+                    🔒
+                    <span>Pagos Seguros</span>
+                </div>
+
+                <div class="beneficio">
+                    🚚
+                    <span>Envíos Rápidos</span>
+                </div>
+
+                <div class="beneficio">
+                    🏷️
+                    <span>Promociones</span>
+                </div>
+
+                <div class="beneficio">
+                    🎧
+                    <span>Atención Personalizada</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ESTADÍSTICAS -->
+
+        <div class="hero-stats">
+
+            <div class="stat-card">
+                <h3>+100</h3>
+                <p>Tiendas activas</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>+10.000</h3>
+                <p>Productos disponibles</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>+5.000</h3>
+                <p>Clientes satisfechos</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>98%</h3>
+                <p>Compras seguras</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- HERO era un baner que no me gusto. 
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Centro Comercial Digital Inteligente</h1>
+
+            <p>
+                Integramos marcas, emprendedores y consumidores
+                en un único ecosistema digital.
+            </p>
+
+            <a href="marketplace.html" class="btn">
+                Explorar Tiendas
+            </a>
+
+        </div>
+
+    </section> -->
+
+    <!-- BUSCADOR -->
+     <!-- BANNER MARKETPLACE -->
+
+<section class="marketplace-banner">
+
+    <div class="marketplace-left">
+
+        <h2>
+            Tu centro comercial digital,
+            todos los días cerca de ti.
+        </h2>
+
+        <p>
+            Explora, compara y descubre las mejores marcas en un solo lugar.
+            Plaza Magna Digital Mall conecta compradores, emprendedores y
+            negocios mediante una experiencia digital moderna y segura.
+        </p>
+
+        <a href="#" class="market-btn">
+            Explorar Tiendas
+        </a>
+
+    </div>
+
+    <!-- Imagen, no se usara <div class="marketplace-right">
+
+        <img src="../img/Banner-principal.jpg.png" alt="Marketplace Digital">
+
+    </div> -->
+
+</section> 
+
+
+    <section class="search-section">
+
+        <h2>¿Qué deseas encontrar?</h2>
+
+        <div class="search-box">
+
+            <input
+            id="searchInput"
+            type="text"
+            placeholder="Buscar productos, marcas, categorías o servicios..."
+>
+
+            <button onclick="buscarMarketplace()">
+    <i class="fa-solid fa-magnifying-glass"></i>
+</button>
+
+        </div>
+
+    </section>
+
+    <!-- CATEGORIAS -->
+
+    <section class="categorias">
+
+        <h2>Categorías Principales</h2>
+
+        <div class="cards">
+
+            <div class="card">🧢 Moda</div>
+            <div class="card">💎 Accesorios</div>
+            <div class="card">💄 Belleza</div>
+            <div class="card">📱 Tecnología</div>
+            <div class="card">🏠 Hogar</div>
+            <div class="card">⚽ Deportes</div>
+            <div class="card">🎮 Gaming</div>
+            <div class="card">🚗 Automotriz</div>
+
+        </div>
+
+    </section>
+
+    <!-- TIENDAS -->
+
+    <section class="tiendas">
+
+        <h2>Tiendas Oficiales del Centro Comercial Digital</h2>
+
+        <div class="cards">
+
+            <div class="store-card">
+
+                <img src="../img/elixxcaps.jpg.png">
+
+                <h3>ELIXXCAPS</h3>
+
+                <p>Moda urbana premium</p>
+
+            </div>
+
+            <div class="store-card">
+
+                <img src="../img/corezza.jpg.png">
+
+                <h3>COREZZA</h3>
+ 
+                <p>Joyería y accesorios premium</p>
+
+            </div>
+
+            <div class="store-card">
+
+                <img src="../img/beauty-store.jpg.PNG">
+
+                <h3>BEAUTY STORE</h3>
+
+                <p>Belleza y cuidado personal</p>
+
+            </div>
+
+            <div class="store-card">
+
+                <img src="../img/tech-store.jpg.PNG">
+
+                <h3>TECH SHOP</h3>
+
+                <p>Tecnología y dispositivos</p>
+
+            </div>
+
+            <div class="store-card">
+
+                <img src="../img/home-market.jpg.PNG">
+
+                <h3>HOME MARKET</h3>
+
+                <p>Productos para el hogar</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICIOS -->
+
+    <section class="servicios">
+
+        <h2>Servicios de Plaza Magna Digital Mall</h2>
+
+        <div class="service-container">
+
+            <div class="service-box">
+
+                <h3>Clientes</h3>
+
+                <ul>
+
+                    <li>Compra online</li>
+                    <li>Carrito inteligente</li>
+                    <li>Seguimiento pedidos</li>
+                    <li>Atención personalizada</li>
+                    <li>Comparación productos</li>
+
+                </ul>
+
+            </div>
+
+            <div class="service-box">
+
+                <h3>Marcas</h3>
+
+                <ul>
+
+                    <li>Tienda virtual</li>
+                    <li>Publicación productos</li>
+                    <li>Gestión inventario</li>
+                    <li>Marketing digital</li>
+                    <li>Reportes ventas</li>
+
+                </ul>
+
+            </div>
+
+            <div class="service-box">
+
+                <h3>Tecnología</h3>
+
+                <ul>
+
+                    <li>Marketplace multitienda</li>
+                    <li>Dashboard</li>
+                    <li>Analítica de datos</li>
+                    <li>Gestión usuarios</li>
+                    <li>Automatización comercial</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>Plaza Magna Digital Mall</h3>
+
+        <p>Conectando el futuro del comercio</p>
+
+        <p>© 2026 Todos los derechos reservados</p>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,599 @@
+/* =========================
+   RESET GENERAL
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background:#F5F7FA;
+    color:#022B3A;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    background:#022B3A;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+    box-shadow:0 2px 10px rgba(0,0,0,.15);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:60px;
+    height:60px;
+    object-fit:contain;
+}
+
+.logo h2{
+    font-size:24px;
+}
+
+.logo p{
+    font-size:13px;
+    color:#00D4FF;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#00D4FF;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    height:550px;
+
+    background:
+    linear-gradient(
+    rgba(2,43,58,.80),
+    rgba(2,43,58,.80)),
+    url('../img/banner-principal.jpg');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-content{
+    max-width:800px;
+    color:white;
+}
+
+.hero h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:#00D4FF;
+    color:#022B3A;
+    text-decoration:none;
+    padding:15px 35px;
+    border-radius:50px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+/* =========================
+   BUSCADOR
+========================= */
+
+.search-section{
+    padding:70px 10%;
+    text-align:center;
+}
+
+.search-section h2{
+    margin-bottom:25px;
+}
+
+.search-box{
+    display:flex;
+    justify-content:center;
+    max-width:700px;
+    margin:auto;
+}
+
+.search-box input{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px 0 0 10px;
+    font-size:16px;
+}
+
+.search-box button{
+    border:none;
+    background:#022B3A;
+    color:white;
+    width:70px;
+    cursor:pointer;
+    border-radius:0 10px 10px 0;
+}
+
+/* =========================
+   TITULOS
+========================= */
+
+section h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:35px;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.categorias,
+.tiendas{
+    padding:70px 10%;
+}
+
+.card{
+    background:white;
+    padding:35px;
+    border-radius:15px;
+    text-align:center;
+    font-size:20px;
+    font-weight:bold;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+/* =========================
+   TIENDAS
+========================= */
+
+.store-card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.store-card:hover{
+    transform:translateY(-8px);
+}
+
+.store-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.store-card h3{
+    padding:20px 20px 5px;
+}
+
+.store-card p{
+    padding:0 20px 25px;
+}
+
+/* =========================
+   SERVICIOS
+========================= */
+
+.servicios{
+    padding:80px 10%;
+    background:white;
+}
+
+.service-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.service-box{
+    background:#F5F7FA;
+    padding:30px;
+    border-radius:20px;
+}
+
+.service-box h3{
+    margin-bottom:20px;
+    color:#022B3A;
+}
+
+.service-box ul{
+    list-style:none;
+}
+
+.service-box li{
+    padding:10px 0;
+    border-bottom:1px solid #ddd;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#022B3A;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+footer h3{
+    margin-bottom:10px;
+}
+
+footer p{
+    margin:5px 0;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:900px){
+
+    header{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero h1{
+        font-size:38px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+}
+
+/* ==========================
+   HERO PREMIUM
+========================== */
+
+.hero-premium{
+
+    background:linear-gradient(
+        135deg,
+        #021A28,
+        #042B3F
+    );
+
+    color:white;
+
+    padding:60px 8%;
+}
+
+.hero-container{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+}
+
+.hero-info{
+
+    flex:2;
+}
+
+.hero-info img{
+
+    width:140px;
+    margin-bottom:20px;
+}
+
+.hero-info h1{
+
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.hero-info h2{
+
+    color:#00D4FF;
+    margin-bottom:20px;
+}
+
+.hero-info p{
+
+    max-width:700px;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.hero-beneficios{
+
+    display:flex;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.beneficio{
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    background:rgba(255,255,255,.05);
+
+    padding:15px;
+    border-radius:15px;
+
+    min-width:120px;
+}
+
+.beneficio span{
+
+    margin-top:8px;
+    text-align:center;
+    font-size:14px;
+}
+
+.hero-stats{
+
+    flex:1;
+
+    display:grid;
+    grid-template-columns:1fr;
+    gap:20px;
+}
+
+.stat-card{
+
+    background:rgba(255,255,255,.06);
+
+    border:1px solid rgba(0,212,255,.20);
+
+    padding:25px;
+
+    border-radius:18px;
+}
+
+.stat-card h3{
+
+    color:#00D4FF;
+    font-size:35px;
+}
+
+.stat-card p{
+
+    margin-top:8px;
+}
+
+/* ==========================
+   MARKETPLACE BANNER
+========================== 
+
+.marketplace-banner{
+
+    background:#031B29;
+
+    padding:70px 8%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+}
+
+.marketplace-left{
+
+    flex:1;
+} */
+
+.marketplace-left h2{
+
+    color:white;
+
+    font-size:48px;
+
+    margin-bottom:25px;
+
+    line-height:1.2;
+}
+
+.marketplace-left p{
+
+    color:#d8e7ee;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+}
+
+.market-btn{ 
+
+    display:inline-block;
+
+    background:#00D4FF;
+
+    color:#022B3A;
+
+    text-decoration:none;
+
+    padding:15px 35px;
+
+    border-radius:50px;
+
+    font-weight:bold;
+
+    transition:.3s;
+}
+
+.market-btn:hover{
+
+    transform:translateY(-3px);
+}
+/*
+.marketplace-right{
+
+    flex:1;
+
+    text-align:center;
+} */
+
+.marketplace-right img{
+
+    width:100%;
+
+    max-width:650px;
+}
+
+/* RESPONSIVE 
+
+@media(max-width:1000px){
+
+    .marketplace-banner{
+
+        flex-direction:column;
+    }
+
+    .marketplace-left{
+
+        text-align:center;
+    }
+
+    .marketplace-left h2{
+
+        font-size:38px;
+    }
+} */
+
+/* ==========================
+   BANNER MARKETPLACE
+========================== */
+
+.marketplace-banner{
+
+    height:500px;
+
+    background:
+    linear-gradient(
+    rgba(2,43,58,.35),
+    rgba(2,43,58,.35)),
+    url('../img/Banner-principal.jpg.png');
+
+    background-size:cover;
+    background-position:center;
+
+     display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:0 8%;
+}
+
+.market-overlay{
+
+   max-width:800px;
+
+    text-align:center;
+
+    margin:auto;
+}
+
+.market-overlay h2{
+
+    color:white;
+
+    font-size:60px;
+
+    line-height:1.1;
+
+    margin-bottom:25px;
+}
+
+.market-overlay p{
+
+    color:#d9edf4;
+
+    font-size:22px;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+}
+
+.market-btn{
+
+    display:inline-block;
+
+    background:#00D4FF;
+
+    color:#022B3A;
+
+    text-decoration:none;
+
+    padding:18px 40px;
+
+    border-radius:50px;
+
+    font-weight:bold;
+
+    transition:.3s;
+}
+
+.market-btn:hover{
+
+    transform:translateY(-4px);
+}
